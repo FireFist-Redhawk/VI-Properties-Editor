@@ -25,6 +25,7 @@
 		</Item>
 		<Item Name="Control.lvclass" Type="LVClass" URL="../Classes/Control/Control.lvclass"/>
 		<Item Name="Item.lvclass" Type="LVClass" URL="../Classes/Item/Item.lvclass"/>
+		<Item Name="Library.lvclass" Type="LVClass" URL="../Classes/Library/Library.lvclass"/>
 		<Item Name="Loading Dialog.lvclass" Type="LVClass" URL="../Classes/Loading Dialog/Loading Dialog.lvclass"/>
 		<Item Name="Project Tree Map.lvclass" Type="LVClass" URL="../Classes/Tree Map/Project Tree Map.lvclass"/>
 		<Item Name="VI.lvclass" Type="LVClass" URL="../Classes/VI/VI.lvclass"/>
@@ -91,6 +92,7 @@
 			<Item Name="Add Folder Item.vi" Type="VI" URL="../SubVIs/Add Folder Item.vi"/>
 			<Item Name="Add Top-Level Item.vi" Type="VI" URL="../SubVIs/Add Top-Level Item.vi"/>
 			<Item Name="Convert Controls to Arrays.vi" Type="VI" URL="../SubVIs/Convert Controls to Arrays.vi"/>
+			<Item Name="Convert Type String to Item Type.vi" Type="VI" URL="../SubVIs/Convert Type String to Item Type.vi"/>
 			<Item Name="Copy to Matching Items.vi" Type="VI" URL="../SubVIs/Copy to Matching Items.vi"/>
 			<Item Name="Filter and Sort Items.vi" Type="VI" URL="../SubVIs/Filter and Sort Items.vi"/>
 			<Item Name="Find and Replace Items.vi" Type="VI" URL="../SubVIs/Find and Replace Items.vi"/>

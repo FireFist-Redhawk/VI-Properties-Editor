@@ -39,6 +39,7 @@
 		<Item Name="Filter Column.ctl" Type="VI" URL="../CTLs/Filter Column.ctl"/>
 		<Item Name="Filter Info.ctl" Type="VI" URL="../CTLs/Filter Info.ctl"/>
 		<Item Name="Filter Type.ctl" Type="VI" URL="../CTLs/Filter Type.ctl"/>
+		<Item Name="Front Panel Controls Enum.ctl" Type="VI" URL="../CTLs/Front Panel Controls Enum.ctl"/>
 		<Item Name="Main Front Panel Controls.ctl" Type="VI" URL="../CTLs/Main Front Panel Controls.ctl"/>
 		<Item Name="Main References.ctl" Type="VI" URL="../CTLs/Main References.ctl"/>
 		<Item Name="Main State Data.ctl" Type="VI" URL="../CTLs/Main State Data.ctl"/>
@@ -128,6 +129,7 @@
 			<Item Name="Format Reentrancy String.vi" Type="VI" URL="../SubVIs/Format Reentrancy String.vi"/>
 			<Item Name="Prepend Text to Item Name.vi" Type="VI" URL="../SubVIs/Prepend Text to Item Name.vi"/>
 			<Item Name="Set Table Colors.vi" Type="VI" URL="../SubVIs/Set Table Colors.vi"/>
+			<Item Name="Text Icon Get Defaults.vi" Type="VI" URL="../SubVIs/Text Icon Get Defaults.vi"/>
 			<Item Name="UI Interlocks.vi" Type="VI" URL="../SubVIs/UI Interlocks.vi"/>
 			<Item Name="Unqualify Item Name.vi" Type="VI" URL="../SubVIs/Unqualify Item Name.vi"/>
 		</Item>
@@ -137,6 +139,7 @@
 			<Item Name="Edit Options.vi" Type="VI" URL="../SubVIs/Edit Options.vi"/>
 			<Item Name="Prompt for Custom Filter.vi" Type="VI" URL="../SubVIs/Prompt for Custom Filter.vi"/>
 			<Item Name="Prompt for Replacement.vi" Type="VI" URL="../SubVIs/Prompt for Replacement.vi"/>
+			<Item Name="Set Text Icon.vi" Type="VI" URL="../SubVIs/Set Text Icon.vi"/>
 		</Item>
 		<Item Name="Custom Errors.lvlib" Type="Library" URL="../SubVIs/Custom Errors/Custom Errors.lvlib"/>
 		<Item Name="FaKI State Machine.lvlib" Type="Library" URL="../SubVIs/FaKI State Machine/FaKI State Machine.lvlib"/>

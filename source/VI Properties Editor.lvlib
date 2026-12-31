@@ -71,7 +71,6 @@
 			<Item Name="Access Scope Glyphs--constant.vi" Type="VI" URL="../SubVIs/Access Scope Glyphs--constant.vi"/>
 			<Item Name="Config Path--constant.vi" Type="VI" URL="../SubVIs/Config Path--constant.vi"/>
 			<Item Name="Default Config--constant.vi" Type="VI" URL="../SubVIs/Default Config--constant.vi"/>
-			<Item Name="Supported Item Types--constant.vi" Type="VI" URL="../SubVIs/Supported Item Types--constant.vi"/>
 		</Item>
 		<Item Name="Data Utility" Type="Folder">
 			<Item Name="Append Copyright to Description.vi" Type="VI" URL="../SubVIs/Append Copyright to Description.vi"/>
@@ -93,6 +92,7 @@
 			<Item Name="Add Folder Item.vi" Type="VI" URL="../SubVIs/Add Folder Item.vi"/>
 			<Item Name="Add Top-Level Item.vi" Type="VI" URL="../SubVIs/Add Top-Level Item.vi"/>
 			<Item Name="Convert Controls to Arrays.vi" Type="VI" URL="../SubVIs/Convert Controls to Arrays.vi"/>
+			<Item Name="Convert Path to Item Type.vi" Type="VI" URL="../SubVIs/Convert Path to Item Type.vi"/>
 			<Item Name="Convert Type String to Item Type.vi" Type="VI" URL="../SubVIs/Convert Type String to Item Type.vi"/>
 			<Item Name="Copy to Matching Items.vi" Type="VI" URL="../SubVIs/Copy to Matching Items.vi"/>
 			<Item Name="Filter and Sort Items.vi" Type="VI" URL="../SubVIs/Filter and Sort Items.vi"/>
